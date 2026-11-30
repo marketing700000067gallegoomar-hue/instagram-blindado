@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instagram Blindado</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(145deg, #050914, #111e34, #172c50);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+main {
+  width: 100%;
+  max-width: 430px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 29px;
+  margin: 8px;
+}
+
+.gold {
+  color: #f4c95d;
+}
+
+.subtitle {
+  color: #bdcbe0;
+  margin-bottom: 28px;
+}
+
+.panel {
+  background: #111e34;
+  border: 1px solid #304a70;
+  border-radius: 20px;
+  padding: 28px 20px;
+  margin-top: 20px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.service {
+  background: #1b2d49;
+  padding: 16px;
+  margin-top: 12px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.service b {
+  color: #f4c95d;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  background: linear-gradient(90deg, #1769dc, #398eff);
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+footer {
+  color: #9eafc8;
+  font-size: 12px;
+  margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+<main>
+  <div class="logo">🛡️</div>
+  <h1>INSTAGRAM</h1>
+  <h1 class="gold">BLINDADO</h1>
+  <p class="subtitle">Protección y seguridad digital</p>
+
+  <section class="panel">
+    <h2>¡BIENVENIDO!</h2>
+    <p>Tu seguridad digital es nuestra prioridad.</p>
+
+    <div class="service">
+      <b>🔐 Protección de cuenta</b>
+      <p>Consejos para mantener tu cuenta segura.</p>
+    </div>
+
+    <div class="service">
+      <b>🛡️ Seguridad avanzada</b>
+      <p>Aprende a proteger tu información personal.</p>
+    </div>
+
+    <div class="service">
+      <b>📱 Asistencia digital</b>
+      <p>Información y orientación sobre seguridad.</p>
+    </div>
+
+    <p style="font-size:13px;color:#bdcbe0">
+      Nunca compartas tu contraseña ni tus códigos de verificación.
+    </p>
+  </section>
+
+  <footer>
+    Instagram Blindado © 2026
+    <br>Seguridad digital y privacidad.
+  </footer>
+</main>
+</body>
+</html>
